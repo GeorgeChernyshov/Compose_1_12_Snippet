@@ -1,11 +1,26 @@
 <resources>
     <string name="app_name">Compose2026Snippet-post25</string>
 
+    <!-- common buttons -->
+    <string name="button_next">Go Next</string>
+    <string name="button_show">Show</string>
+
+    <!-- animations -->
+    <string name="animations_alpha">Alpha</string>
+    <string name="animations_color">Color</string>
+    <string name="animations_size">Size</string>
+    <string name="animations_rerandom">Reshuffle</string>
+
     <!-- grid -->
     <string name="grid_description">Play around with the new Grid composable!</string>
     <string name="grid_slider_columns">Columns</string>
     <string name="grid_slider_rows">Rows</string>
 
     <!-- screen labels -->
+    <string name="label_animations">Animations</string>
+    <string name="label_animations_ac">Animated Content</string>
+    <string name="label_animations_av">Animated Visibility</string>
+    <string name="label_animations_list">Animated Lists</string>
+    <string name="label_animations_value_based">Value-based Animations</string>
     <string name="label_grid">Grid</string>
 </resources>
